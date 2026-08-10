@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span>&lt;</span> Dilshod <span>/&gt;</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About Me</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+
+                <a href="contact.html" class="hire-btn">
+                    Hire Me
+                    <span>↗</span>
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- ========================= PROJECTS ========================= -->
+    <main>
+        <section class="projects-section">
+            <div class="projects-container"> <!-- SECTION HEADING -->
+                <div class="projects-heading">
+                    <div>
+                        <p class="section-label"> SELECTED WORK </p>
+                        <h1> My <span>Projects</span> </h1>
+                    </div>
+                    <div class="projects-count"> <span>05</span>
+                        <p> Projects<br> Completed </p>
+                    </div>
+                </div> <!-- ========================= FEATURED PROJECT ========================= -->
+                <article class="featured-project project-item" data-category="web javascript">
+                    <div class="featured-image">
+                        <div class="project-placeholder"> <span>&lt;/&gt;</span>
+                            <p> FEATURED PROJECT </p>
+                        </div>
+                        <div class="featured-badge"> ★ Featured </div>
+                    </div>
+                    <div class="featured-content"> <span class="project-number"> 01 — FEATURED </span>
+                        <h2> Personal Portfolio </h2>
+                        <p> A modern and responsive personal portfolio website designed to showcase my skills, projects
+                            and experience in a clean and interactive way. </p> <!-- Technologies -->
+                        <div class="tech-list"> <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span>
+                            <span>Responsive</span> </div> <!-- Buttons -->
+                        <div class="project-buttons"> <a href="#" class="demo-btn"> Live Demo <span>↗</span> </a> <a
+                                href="#" class="github-btn"> GitHub <span>↗</span> </a> </div>
+                    </div>
+                </article> <!-- ========================= FILTER ========================= -->
+                <div class="project-filter"> <button class="filter-btn active" data-filter="all"> All </button> <button
+                        class="filter-btn" data-filter="web"> Web </button> <button class="filter-btn"
+                        data-filter="javascript"> JavaScript </button> <button class="filter-btn" data-filter="python">
+                        Python </button> <button class="filter-btn" data-filter="java"> Java </button> </div>
+                <!-- ========================= PROJECT GRID ========================= -->
+                <div class="projects-grid"> <!-- PROJECT 02 -->
+                    <article class="project-card project-item" data-category="web javascript">
+                        <div class="project-image">
+                            <div class="project-placeholder small"> <span>01</span> </div>
+                            <div class="project-overlay"> <a href="#"> View Project ↗ </a> </div>
+                        </div>
+                        <div class="project-card-content"> <span class="project-number"> 02 </span>
+                            <h3> Weather App </h3>
+                            <p> A responsive weather application using a real-time weather API. </p>
+                            <div class="tech-list"> <span>HTML</span> <span>CSS</span> <span>JavaScript</span>
+                                <span>API</span> </div>
+                            <div class="card-links"> <a href="#"> Live Demo ↗ </a> <a href="#"> GitHub ↗ </a> </div>
+                        </div>
+                    </article> <!-- PROJECT 03 -->
+                    <article class="project-card project-item" data-category="javascript web">
+                        <div class="project-image">
+                            <div class="project-placeholder small"> <span>02</span> </div>
+                            <div class="project-overlay"> <a href="#"> View Project ↗ </a> </div>
+                        </div>
+                        <div class="project-card-content"> <span class="project-number"> 03 </span>
+                            <h3> To-Do Application </h3>
+                            <p> Interactive task management app with local storage support. </p>
+                            <div class="tech-list"> <span>HTML</span> <span>CSS</span> <span>JavaScript</span> </div>
+                            <div class="card-links"> <a href="#"> Live Demo ↗ </a> <a href="#"> GitHub ↗ </a> </div>
+                        </div>
+                    </article> <!-- PROJECT 04 -->
+                    <article class="project-card project-item" data-category="python">
+                        <div class="project-image">
+                            <div class="project-placeholder small"> <span>03</span> </div>
+                            <div class="project-overlay"> <a href="#"> View Project ↗ </a> </div>
+                        </div>
+                        <div class="project-card-content"> <span class="project-number"> 04 </span>
+                            <h3> Python AI Assistant </h3>
+                            <p> A simple AI assistant built with Python for learning and automation. </p>
+                            <div class="tech-list"> <span>Python</span> <span>AI</span> </div>
+                            <div class="card-links"> <a href="#"> Demo ↗ </a> <a href="#"> GitHub ↗ </a> </div>
+                        </div>
+                    </article> <!-- PROJECT 05 -->
+                    <article class="project-card project-item" data-category="java">
+                        <div class="project-image">
+                            <div class="project-placeholder small"> <span>04</span> </div>
+                            <div class="project-overlay"> <a href="#"> View Project ↗ </a> </div>
+                        </div>
+                        <div class="project-card-content"> <span class="project-number"> 05 </span>
+                            <h3> Language Learning App </h3>
+                            <p> A language learning application concept built with Java and Android. </p>
+                            <div class="tech-list"> <span>Java</span> <span>Android</span> <span>AI</span> </div>
+                            <div class="card-links"> <a href="#"> Demo ↗ </a> <a href="#"> GitHub ↗ </a> </div>
+                        </div>
+                    </article>
+                </div> <!-- VIEW ALL -->
+                <div class="view-all"> <a href="#"> View All Projects <span>→</span> </a> </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Footer Top -->
+        <div class="footer-top">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <span>&lt;</span> Dilshod <span>/&gt;</span>
+                </a>
+
+                <p>
+                    Creative Frontend Developer creating
+                    modern, beautiful and user-friendly websites.
+                </p>
+
+                <div class="footer-status">
+                    <span class="status-dot"></span>
+                    Available for work
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <!-- Services -->
+            <div class="footer-column">
+
+                <h3>Services</h3>
+
+                <a href="#">Web Development</a>
+                <a href="#">UI / UX Design</a>
+                <a href="#">Responsive Design</a>
+                <a href="#">Frontend Development</a>
+                <a href="#">Website Optimization</a>
+
+            </div>
+
+
+            <!-- Contact -->
+            <div class="footer-column contact-column">
+
+                <h3>Let's Connect</h3>
+
+                <a href="mailto:yourmail@gmail.com">
+                    yourmail@gmail.com
+                </a>
+
+                <a href="tel:+998000000000">
+                    +998 00 000 00 00
+                </a>
+
+                <p>
+                    Uzbekistan
+                </p>
+
+                <!-- Social Media -->
+                <div class="social-links">
+
+                    <a href="#" aria-label="GitHub">
+                        GH
+                    </a>
+
+                    <a href="#" aria-label="Telegram">
+                        TG
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        IN
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        IG
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> Dilshod.
+                All rights reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="#">Privacy Policy</a>
+
+                <span>•</span>
+
+                <a href="#">Terms & Conditions</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

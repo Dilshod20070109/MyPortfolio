@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <span>&lt;</span> Dilshod <span>/&gt;</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="about.html" class="nav-link">About Me</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+
+                <a href="contact.html" class="hire-btn">
+                    Hire Me
+                    <span>↗</span>
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- ========================= BLOG ========================= -->
+    <main>
+        <section class="blog-section">
+            <div class="blog-container"> <!-- Heading -->
+                <div class="blog-heading">
+                    <div>
+                        <p class="section-label"> MY THOUGHTS & KNOWLEDGE </p>
+                        <h1> Latest <span>Articles</span> </h1>
+                    </div>
+                    <div class="blog-description">
+                        <p> I share my experiences, ideas and things I learn while growing as a developer. </p>
+                    </div>
+                </div> <!-- ========================= FEATURED ARTICLE ========================= -->
+                <article class="featured-article blog-item" data-category="development">
+                    <div class="article-image">
+                        <div class="article-placeholder"> <span>&lt;/&gt;</span>
+                            <p> FEATURED ARTICLE </p>
+                        </div>
+                        <div class="article-category"> DEVELOPMENT </div>
+                    </div>
+                    <div class="featured-article-content">
+                        <div class="article-meta"> <span> 10 AUG 2026 </span> <span>•</span> <span> 6 MIN READ </span>
+                        </div>
+                        <h2> How I Built My First Personal Portfolio </h2>
+                        <p> Creating my first portfolio taught me a lot about web development, design, responsive
+                            layouts and user experience. </p>
+                        <div class="article-tags"> <span> HTML </span> <span> CSS </span> <span> JavaScript </span>
+                        </div> <a href="#" class="read-btn"> Read Article <span>↗</span> </a>
+                    </div>
+                </article> <!-- ========================= FILTER ========================= -->
+                <div class="blog-filter"> <button class="blog-filter-btn active" data-filter="all"> All </button>
+                    <button class="blog-filter-btn" data-filter="development"> Development </button> <button
+                        class="blog-filter-btn" data-filter="javascript"> JavaScript </button> <button
+                        class="blog-filter-btn" data-filter="css"> CSS </button> <button class="blog-filter-btn"
+                        data-filter="python"> Python </button> <button class="blog-filter-btn" data-filter="tutorial">
+                        Tutorials </button> </div> <!-- ========================= ARTICLES ========================= -->
+                <div class="blog-grid"> <!-- ARTICLE 01 -->
+                    <article class="blog-card blog-item" data-category="javascript">
+                        <div class="blog-card-image">
+                            <div class="article-placeholder small"> <span>JS</span> </div> <span class="card-category">
+                                JAVASCRIPT </span>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="article-meta"> <span> 08 AUG 2026 </span> <span>•</span> <span> 5 MIN </span>
+                            </div>
+                            <h3> 10 JavaScript Tips Every Beginner Should Know </h3>
+                            <p> Simple JavaScript concepts that helped me become a better developer. </p> <a href="#"
+                                class="article-link"> Read More → </a>
+                        </div>
+                    </article> <!-- ARTICLE 02 -->
+                    <article class="blog-card blog-item" data-category="css">
+                        <div class="blog-card-image">
+                            <div class="article-placeholder small"> <span>CSS</span> </div> <span class="card-category">
+                                CSS </span>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="article-meta"> <span> 05 AUG 2026 </span> <span>•</span> <span> 4 MIN </span>
+                            </div>
+                            <h3> Modern CSS Techniques I Use in My Projects </h3>
+                            <p> Useful CSS techniques for building modern and responsive interfaces. </p> <a href="#"
+                                class="article-link"> Read More → </a>
+                        </div>
+                    </article> <!-- ARTICLE 03 -->
+                    <article class="blog-card blog-item" data-category="python">
+                        <div class="blog-card-image">
+                            <div class="article-placeholder small"> <span>PY</span> </div> <span class="card-category">
+                                PYTHON </span>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="article-meta"> <span> 01 AUG 2026 </span> <span>•</span> <span> 7 MIN </span>
+                            </div>
+                            <h3> Why I Started Learning Python </h3>
+                            <p> My experience learning Python and how it helps me understand programming. </p> <a
+                                href="#" class="article-link"> Read More → </a>
+                        </div>
+                    </article> <!-- ARTICLE 04 -->
+                    <article class="blog-card blog-item" data-category="tutorial">
+                        <div class="blog-card-image">
+                            <div class="article-placeholder small"> <span>&lt;/&gt;</span> </div> <span
+                                class="card-category"> TUTORIAL </span>
+                        </div>
+                        <div class="blog-card-content">
+                            <div class="article-meta"> <span> 28 JUL 2026 </span> <span>•</span> <span> 6 MIN </span>
+                            </div>
+                            <h3> How to Build a Responsive Navigation Bar </h3>
+                            <p> A beginner-friendly guide to creating a responsive navigation menu. </p> <a href="#"
+                                class="article-link"> Read More → </a>
+                        </div>
+                    </article>
+                </div> <!-- View All -->
+                <div class="blog-view-all"> <a href="#"> View All Articles <span>→</span> </a> </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Footer Top -->
+        <div class="footer-top">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    <span>&lt;</span> Dilshod <span>/&gt;</span>
+                </a>
+
+                <p>
+                    Creative Frontend Developer creating
+                    modern, beautiful and user-friendly websites.
+                </p>
+
+                <div class="footer-status">
+                    <span class="status-dot"></span>
+                    Available for work
+                </div>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+
+            <!-- Services -->
+            <div class="footer-column">
+
+                <h3>Services</h3>
+
+                <a href="#">Web Development</a>
+                <a href="#">UI / UX Design</a>
+                <a href="#">Responsive Design</a>
+                <a href="#">Frontend Development</a>
+                <a href="#">Website Optimization</a>
+
+            </div>
+
+
+            <!-- Contact -->
+            <div class="footer-column contact-column">
+
+                <h3>Let's Connect</h3>
+
+                <a href="mailto:yourmail@gmail.com">
+                    yourmail@gmail.com
+                </a>
+
+                <a href="tel:+998000000000">
+                    +998 00 000 00 00
+                </a>
+
+                <p>
+                    Uzbekistan
+                </p>
+
+                <!-- Social Media -->
+                <div class="social-links">
+
+                    <a href="#" aria-label="GitHub">
+                        GH
+                    </a>
+
+                    <a href="#" aria-label="Telegram">
+                        TG
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        IN
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        IG
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> Dilshod.
+                All rights reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+
+                <a href="#">Privacy Policy</a>
+
+                <span>•</span>
+
+                <a href="#">Terms & Conditions</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
